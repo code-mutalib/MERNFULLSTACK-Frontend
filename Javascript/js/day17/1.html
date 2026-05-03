@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Practice</title>
+  </head>
+  <body>
+    <h1>Practice</h1>
+
+    <script>
+      let mobile = {
+        company: 'Samsunf',
+        model: 'Galaxy S21',
+        color: 'Cyrstalline Blue',
+        price: 20000,
+        ram: '8g',
+        storage: '256gb',
+        calling: function () {
+          console.log('Mobile is for Gaming');
+          return 'hello';
+        },
+      };
+
+      // console.log(mobile);
+      // console.log(mobile.model);
+      // console.log(mobile.calling());
+
+      let a = mobile;
+      console.log(a); //it will copy reference of mobile object
+      a.price = 25000; //it will change price in both a and mobile object
+      console.log(mobile); // mutation is happening. 
+
+      let add = (a, b) => {
+        let result = a + b;
+        console.log(result);
+        return result;
+      };
+
+      add(2, 4); //function call
+    </script>
+  </body>
+</html>

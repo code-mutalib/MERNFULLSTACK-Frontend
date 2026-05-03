@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>Array Method</h1>
+     <!-- methods are push, pop, shift, unshift -->
+     <script>
+          let scores = [10,20,30,40];
+          console.log(scores);
+          scores.push(50);  //it adds new element at the end of array
+          console.log(scores);
+          
+          scores.pop(); //it deletes last element of array
+          scores.pop();
+          console.log(scores);
+          
+          //it adds new element at the start of array
+          scores.unshift(200);
+          console.log(scores);
+          scores.shift()  //it delets first element of array
+          console.log(scores);
+
+          console.log(scores.unshift(5,15,25)); //it adds multiple elements at the start of array
+     </script>
+</body>
+</html>

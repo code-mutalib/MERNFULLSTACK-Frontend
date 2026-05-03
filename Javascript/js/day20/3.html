@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>ES 6 JavaScript</h1>
+     <h2>Spread Opreator</h2>
+     <!-- Spread operator spread or add existing array into another array -->
+     <script>
+          let arr1 = [10,20,30]
+          let arr2 = [100,200,arr1[0],arr1[1],arr1[2]]
+          console.log(arr2);
+          let arr3 = [100,20,...arr1,...arr2]  // spread opreator
+          console.log(arr3);
+
+          let arr=[20,30,40,50]
+          arr=[...arr,10,20]  // for array updation using spread opreator
+          console.log(arr);
+          console.log(...arr); //to spread what is inside a array
+
+          arr=[1,...arr,40,70]
+          console.log(arr);
+
+
+          //spread opreator in object
+          let person = {
+               name : "Abdul Mutalib",
+               age : 20
+          }
+          console.log(person);
+
+          person={...person,city:"Nanded"}  //adding property in object using spread operator
+          console.log(person);
+          
+          person={...person,age:18}  //updating property in object using spread operator
+          console.log(person);
+     </script>
+</body>
+</html>

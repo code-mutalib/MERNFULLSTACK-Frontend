@@ -1,0 +1,86 @@
+.tekisky-navbar {
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.tekisky-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO SECTION */
+.tekisky-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  color: #007bff;
+  font-size: 20px;
+  transform: rotate(180deg);
+  font-weight: bold;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007bff;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 11px;
+  color: #555;
+}
+
+/* NAV LINKS */
+.tekisky-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tekisky-links a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s, border-color 0.3s;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 4px;
+}
+
+.tekisky-links a:hover {
+  color: #007bff;
+}
+
+.tekisky-links a.active {
+  color: #007bff;
+  border-color: #007bff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .tekisky-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tekisky-links {
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1 >Events in JavaScript</h1>
+     <div id="demo"></div>
+     <button id="btn1">Click Me !</button>
+
+     <script>
+          let mouseOutEventHandler=()=>{
+               document.getElementById('demo').innerHTML=""
+          }
+          let mouseOverEventHandler=()=>{
+               document.getElementById('demo').innerHTML=`Java is a high-level, object-oriented programming language developed by Sun Microsystems in 1995` 
+          }
+
+          let btn1 = document.getElementById('btn1')
+          btn1.addEventListener('click',()=>{  //anonymous function
+               console.log('Hello');
+          })
+     </script>
+</body>
+</html>

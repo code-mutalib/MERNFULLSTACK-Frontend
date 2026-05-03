@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <h1 class="c1" id="demo">Hello</h1> -->
+    <div class="c1"></div>
+
+    <script>
+      let eles = document.querySelector('.c1'); //it will select first element with class c1
+      let tag1 = document.createElement('h1'); //create element
+      tag1.innerHTML = 'Hello';
+      eles.appendChild(tag1);
+      eles.style.color = 'red';
+    </script>
+  </body>
+</html>

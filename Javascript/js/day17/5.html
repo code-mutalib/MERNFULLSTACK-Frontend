@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>Object function constructor</h1>
+     
+     <script>
+          //using function object constructor
+          function Emp(empId,name,course,address) {
+               this.empId=empId
+               this.name=name
+               this.course=course
+               this.address=address
+          }
+
+          let emp1=new Emp(1,"sonu",'MERN','WS')
+          console.log(emp1);
+          let emp2=new Emp(2,"monu",'MERN','WS')
+          console.log(emp2);
+     </script>
+</body>
+</html>

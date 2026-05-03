@@ -1,0 +1,1 @@
+alert(`i am coming from external file`);

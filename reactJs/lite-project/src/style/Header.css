@@ -1,0 +1,31 @@
+/* Style for the main list container */
+.ui {
+  list-style: none;           /* Remove bullets */
+  margin: 0;
+  padding: 0;
+  width: 250px;               /* Optional width */
+  font-family: Arial, sans-serif;
+}
+
+/* Style for each list item */
+.li {
+  background-color: #f4f4f4;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+.li:hover {
+  color: white;
+  background-color: #007bff;
+  transform: translateX(5px);
+  cursor: pointer;
+}
+
+/* Optional: active or selected item */
+/* .li.active {
+  background-color: #007bff;
+  color: white;
+} */

@@ -1,0 +1,62 @@
+div{
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 50px;
+     color: #000000;
+     text-align: center justify;
+     border: 1px solid red;
+     padding: 100px;
+     margin: 100px;
+     background-color: #f0f0f0;
+     box-shadow: 10px 10px 5px #797979;
+}
+.heading{
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     font-size: 100px;
+     text-align: center;
+     margin-bottom: 20px;
+     text-transform: uppercase;
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSgkrYsVQkBwTJ6YQ8JtkT-VwyvKnd9xjyeQ&s);
+     color: transparent;
+     background-size: cover;
+     background-clip: text;
+     filter: drop-shadow(2px 2px 5px gray);
+}
+img{
+     width: 300px;
+     margin: 50px;
+     filter: drop-shadow(10px 10px 10px black);
+}
+.image-2{
+     width: 250px;
+     margin: 50px;
+     padding: 10px 10px 10px 10px;
+     filter: drop-shadow(-10px -10px 10px black);
+}
+.image-3{
+     width: 200px;
+     margin: 50px;
+     padding: 10px 10px 10px 10px;
+     filter: drop-shadow(10px 10px 10px gray);
+}
+.heading-2{
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     font-size: 150px;
+     text-align: center;
+     color: crimson;
+     text-shadow: -10px -10px 10px black;
+     text-transform: uppercase;
+}
+.container{
+     height: 200px;
+     width: 200px;
+     margin: 100px;
+     border: 1px solid red;
+     box-shadow: -10px -10px 10px black;
+}
+#section{
+     height: 200px;
+     width: 200px;
+     margin: 100px;
+     border: 10px groove red;
+     box-shadow: 10px 10px 10px gray;
+}

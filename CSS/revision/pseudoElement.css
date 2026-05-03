@@ -1,0 +1,25 @@
+p::first-line{
+     color: blue;
+}
+
+p::first-letter{
+     font-size: 30px;
+     color: red;
+}
+p::before{
+     content: '
+     Mutalib';
+}
+
+p::after{
+     content: url();
+}
+
+p::selection{
+     color: yellow;
+     background-color: green;
+}
+
+input::placeholder{
+     color: red;
+}

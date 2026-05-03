@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>ES 6 JavaScript</h1>
+     <h2>Rest parameters</h2>
+     <!-- rest parameter takes parameters in the form of array -->
+     <script>
+          //(...) stores parameters in a form of array
+          add=(...a)=>{   // a =[10,20,30,...etc]
+               let result = 0
+               for(val of a){
+                    result = result + val
+               }
+               console.log(result);
+          }
+
+          add(2,3)
+          add(10,20,30)
+          add(10,20,30,40)
+          add(10,20,30,40,50)
+     </script>
+</body>
+</html>

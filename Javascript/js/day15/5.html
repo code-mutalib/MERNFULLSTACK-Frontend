@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Array</h1>
+    <h2>array in for of loop</h2>
+
+    <script>
+      let fruits = ['Banana', 'Apple', 'Mango', 'Orange'];
+      //for of loop
+      //it will iterate over values of array
+      //it is used only for array and string
+      //it will not give index of array
+      for (let fruit of fruits) {
+           console.log(fruit);
+      }
+
+      for (fruit in fruits) {
+        console.log(fruit); //it shows the index no.
+           console.log(fruits[fruit]);  //it shows the value in the index no.
+      }
+    </script>
+  </body>
+</html>

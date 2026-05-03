@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>JS Tutorials</h1>
+     <h2>Arguments Objects</h2>
+     
+     <script>
+          function add(){
+
+               if(arguments.length == 0){
+                    console.log(`No Arguments are passed!`);
+               }else{
+                    let sum = 0;
+                    for(let i = 0; i < arguments.length; i++){
+                         sum = sum + arguments[i];
+                    }    
+                    console.log(sum);
+               }
+          }
+               // A function is stored in a variable
+          let addition =  add; 
+               //You can also store a function in a variable and can call the varailbe instead of function
+          addition(5, 2); 
+               //addition is a variable which have a function stored in it and a variable is called 
+          add(5,7,10);
+     </script>
+</body>
+</html>

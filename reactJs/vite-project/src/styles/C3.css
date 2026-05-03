@@ -1,0 +1,78 @@
+body {
+  background-color: #b9f7de;
+  font-family: "Poppins", sans-serif;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.expense-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+}
+
+.expense-item {
+  background-color: #203a52;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s;
+}
+
+.expense-item:hover {
+  transform: scale(1.02);
+}
+
+.date-box {
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 10px;
+  text-align: center;
+  width: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.month {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.year {
+  font-size: 10px;
+  color: #aaa;
+}
+
+.day {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.title {
+  flex: 1;
+  margin-left: 20px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.price {
+  background-color: #5a41f3;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  font-size: 16px;
+}

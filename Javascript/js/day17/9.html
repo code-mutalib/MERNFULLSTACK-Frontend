@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>for in loop in object</h1>
+
+    <script>
+      let user = {
+        name: 'John',
+        age: 30,
+        'likes birds': true,
+      };
+
+      //for in loop
+      //it will iterate all keys in object
+      //it is used only for object
+      //it will give key of object
+      for (key in user) {
+        //key is a varaible in which user object is stored
+        console.log(key);  // to show output in console key is used
+        console.log(user[key]); //to show value array notation is used.
+      }
+    </script>
+  </body>
+</html>

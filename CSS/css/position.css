@@ -1,0 +1,25 @@
+*{
+     margin: 0;
+     padding: 0;
+}
+.container{
+     height: 300px;
+     width: 300px;
+     background-color: red;
+     position: absolute;
+     top: 50px;
+     left: 100px;
+     
+}
+.container2{
+     height: 300px;
+     width: 300px;
+     background-color: blue;
+}
+
+.c1{
+     height: 300px;
+     width: 300px;
+     background-color: green;
+     position: absolute;
+}

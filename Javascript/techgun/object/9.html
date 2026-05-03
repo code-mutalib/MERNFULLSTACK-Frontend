@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>" This " keyword in object</h1>
+     <h2></h2>
+
+     <script>
+          let person = {
+               firstName : 'Abdul',
+               lastName : 'Mutalib',
+               sayHello () {
+                    console.log("Hello ! i am " + this.lastName + " and i have a " + car.brand + " car");
+               }
+          };
+
+          let car = {
+               brand : 'Tata',
+               model : 'Safari',
+          }
+
+          person.sayHello();
+     </script>
+</body>
+</html>

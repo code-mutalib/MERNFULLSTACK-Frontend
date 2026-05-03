@@ -1,0 +1,38 @@
+*{
+     margin: 0;
+     padding: 0;
+}
+div{
+     height: 100px;
+     width: 100%;
+     /* border: 1px solid red; */
+     display: flex;
+     /* justify-content: center; */
+     align-items: center;
+     box-shadow: bottom 2px solid black;
+     position: fixed;
+     background-color: #fff;
+}
+img{
+     height: 100px;
+}
+ul{
+     height: 100px;
+     width: 100%;
+     list-style-type: none;
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+}
+.lisi li{
+     text-decoration: underline;
+     font-family: 'Courier New', Courier, monospace;
+     font-size: 20px;
+     font-weight: bold;
+     justify-content: space-between;
+     cursor: pointer;
+}
+.lisi li:hover{          /* This is a pesudo selector */
+     color: skyblue;
+     text-decoration: underline;
+}

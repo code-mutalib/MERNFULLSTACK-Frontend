@@ -1,0 +1,19 @@
+p{
+     /* background-color: cadetblue; */
+
+     background-image: url(img2.jpeg);
+     background-repeat: no-repeat;
+     /* background-repeat: repeat-x; */
+     /* background-repeat: repeat-y; */
+
+     /* background-size: cover; */
+     /* background-size: contain; */
+     background-size:250px ;
+
+     background-attachment: fixed;
+
+     /* background-position: right top; */
+     /* background-position: right bottom; */
+     background-position: center;
+
+}

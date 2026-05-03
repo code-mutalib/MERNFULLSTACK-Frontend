@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     
+</head>
+<body>
+     <h1 class="c1" id="demo">Hello</h1>
+     <div class="c2"></div>
+     <h1>hiiiiiiiiii</h1>
+     <h1>hellllllllllllllllllo</h1>
+     <script>
+         let elements = document.querySelector('.c1') //it will select first element with class c1
+         let p=  document.createElement('h1')
+         p.innerHTML="I am p tag"
+          elements.append(p)
+        for (let el of elements) {
+               el.innerHTML="Sorry"
+               el.style.color="blue"
+               el.style.fontSize="20px"
+               el[2].innerHTML="i am object"
+         }
+     </script>
+</body>
+</html>

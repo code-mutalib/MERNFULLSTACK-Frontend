@@ -1,0 +1,26 @@
+.container{
+     height: 400px;
+     width: 400px;
+     background: linear-gradient(to bottom, orange, white, green);
+}
+.container-2{
+     height: 400px;
+     width: 400px;
+     background: radial-gradient(red, green, blue,orange);
+}
+.container-3{
+     height: 400px;
+     width: 400px;
+     background: conic-gradient(red, rgb(0, 128, 0), blue, orange, red);
+
+}
+h1{
+     text-transform: uppercase;
+     font-size: 300px;
+     text-align: center;
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     color: transparent;
+     background-clip: text;
+     background-image: linear-gradient(to bottom, orange, white, green);
+     background-size: cover;
+}

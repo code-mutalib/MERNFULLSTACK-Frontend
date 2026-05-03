@@ -1,0 +1,74 @@
+.why-choose {
+  background-color: #fff;
+  padding: 80px 8%;
+  font-family: "Poppins", sans-serif;
+}
+
+.why-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0a0a0a;
+  margin-bottom: 50px;
+}
+
+.why-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.why-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+}
+
+.why-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
+}
+
+.why-text {
+  flex: 1.2;
+  min-width: 320px;
+}
+
+.why-point {
+  margin-bottom: 25px;
+}
+
+.why-point h3 {
+  font-size: 1.1rem;
+  color: #000;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.why-point p {
+  color: #444;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .why-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .why-text {
+    text-align: center;
+  }
+
+  .why-image img {
+    max-width: 350px;
+  }
+}

@@ -1,0 +1,16 @@
+.box1{
+     height: 100px;
+     width: 300px;
+     border: 1px solid black;
+     margin-bottom: 20px;
+     padding: 30px; /* Add padding */
+     box-sizing: border-box; /* Change to border-box to include padding in total width and height */
+}
+
+.box2{
+     height: 100px;
+     width: 300px;
+     border: 1px solid black;
+     padding: 30px;
+     box-sizing: border-box;
+}

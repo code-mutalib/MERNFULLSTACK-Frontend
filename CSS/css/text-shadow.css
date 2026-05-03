@@ -1,0 +1,32 @@
+.heading{
+     text-transform: uppercase;
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     font-size: 200px;
+     text-shadow: 10px 10px 10px gray;
+}
+.heading-1{
+     text-transform: uppercase;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     font-size: 180px;
+     color: crimson;
+     text-shadow: -10px -10px 10px black;
+}
+.container {
+     height: 200px;
+     width: 200px;
+     margin: 100px;
+     border: 1px solid red;
+     box-shadow: 10px 10px 10px gray;
+}
+.container-1 {
+     height: 200px;
+     width: 200px;
+     margin: 100px;
+     border: 1px solid red;
+     box-shadow: -10px -10px 10px black;
+}
+img{
+     width: 300px;
+     margin: 100px;
+     filter: drop-shadow(10px 10px 10px black);
+}

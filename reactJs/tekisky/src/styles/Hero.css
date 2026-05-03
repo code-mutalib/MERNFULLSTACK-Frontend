@@ -1,0 +1,100 @@
+.hero {
+  background: #f9fdff url("https://www.transparenttextures.com/patterns/circuits.png");
+  background-size: cover;
+  padding: 80px 5%;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 320px;
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #0a0a0a;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.hero-btn {
+  background-color: #0096db;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #007bb8;
+}
+
+/* Right side illustration placeholder */
+.hero-image {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration-placeholder {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(145deg, #e6f7ff, #cceeff);
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0, 150, 219, 0.2);
+}
+
+.circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  background-color: #0096db;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.bars {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  width: 100px;
+  height: 20px;
+  background-color: #0096db;
+  border-radius: 10px;
+  transform: translateX(-50%);
+}
+
+.rocket {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  width: 20px;
+  height: 60px;
+  background-color: #007bb8;
+  border-radius: 10px;
+  transform: translateX(-50%);
+}

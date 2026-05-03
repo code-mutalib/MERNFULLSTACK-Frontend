@@ -1,0 +1,13 @@
+.c1{
+     height: 300px;
+     width: 300px;
+     background-color: green;
+     position: absolute;
+}
+
+img{
+     height: 300px;
+     width: 300px;
+     position: relative;
+
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <style>
+          c1{
+               font: 60px san-serif;
+          }
+          c2{
+               font: 10px;
+          }
+     </style>
+</head>
+<body>
+     <h1>DOM : Document Object Model</h1>
+     <h1 class="c1" id="demo">Hello</h1>
+     <!-- <div><p style="color: red;">hiiiiiiiiiiiiiiiii</p></div> -->
+     <script>
+          let e1 = document.getElementById('demo') //it will select element with id demo
+          console.log(e1);
+          e1.style.color="magenta"
+          e1.className="c2"  //in javascript class attribute 
+     </script>
+</body>
+</html>

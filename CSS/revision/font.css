@@ -1,0 +1,11 @@
+h1{
+     font-style: italic;
+     font-variant-emoji: emoji;
+}
+#demo{
+     font-size: 30px;
+     font-weight: 900;
+     font-variant: small-caps;
+     /* font-family: cursive; */
+     font-family: "Cedarville Cursive", cursive;
+}

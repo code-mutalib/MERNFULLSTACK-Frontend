@@ -1,0 +1,33 @@
+/* h1{
+     color: blueviolet;
+} */
+
+/* p{
+     color: red;
+} */
+
+/* #myData{
+     color: chartreuse;
+} */
+
+/* #myParagraph{
+     color: brown;
+} */
+
+/* div{
+     color: blue;
+} */
+
+/* .colorBlue{
+     color: rgb(5, 5, 102);
+} */
+
+/* *{
+     color: chocolate;
+
+     font-size: 50px;
+} */
+
+.colorBlue,div,#myData,h1{
+     color: yellow;
+}

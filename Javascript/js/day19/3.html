@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>Events in JavaScript</h1>
+     <div id="demo"></div>
+     <button id="btn">Click Me !</button>
+
+     <script>
+          let mouseOutEventHandler=()=>{
+               document.getElementById('demo').innerHTML=""
+          }
+          let mouseOverEventHandler=()=>{
+               document.getElementById('demo').innerHTML=`Java is a high-level, object-oriented programming language developed by Sun Microsystems in 1995. 
+               
+               It is widely used for building cross-platform applications due to its "write once, run anywhere" capability. 
+               
+               Java programs run on the Java Virtual Machine (JVM), which allows them to be executed on any device with a compatible JVM. 
+               
+               The language has a strong and simple syntax, making it beginner-friendly yet powerful for advanced users. 
+               
+               Java supports multithreading, allowing programs to perform multiple tasks simultaneously. 
+               
+               Its robust memory management and security features make it ideal for enterprise-level applications. 
+               
+               Java is commonly used in Android development, web applications, and large-scale systems. 
+               
+               The extensive standard library and large community support add to its popularity. 
+               
+               Over the years, Java has evolved with regular updates and modern features. 
+               
+               Overall, Java remains one of the most reliable and versatile programming languages in the world.`
+          }
+
+          // document.getElementById('btn').addEventListener()  //one way to use this function
+          let btn1 = document.getElementById('btn')
+          btn1.addEventListener('click',mouseOverEventHandler)
+     </script>
+</body>
+</html>

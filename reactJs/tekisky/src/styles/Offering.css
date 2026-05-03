@@ -1,0 +1,82 @@
+.offerings {
+  padding: 80px 8%;
+  background: #f9fdff url("https://www.transparenttextures.com/patterns/circuits.png");
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+}
+
+.offerings-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0b0b0b;
+  margin-bottom: 50px;
+}
+
+.offering-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 50px;
+  overflow: hidden;
+  gap: 40px;
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.offering-card:hover {
+  transform: translateY(-5px);
+}
+
+.offering-card.reverse {
+  flex-direction: row;
+}
+
+.offering-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.offering-img img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: contain;
+}
+
+.offering-text {
+  flex: 2;
+  color: #333;
+}
+
+.offering-text h3 {
+  font-size: 1.4rem;
+  color: #0a0a0a;
+  font-weight: 600;
+  margin-bottom: 15px;
+  background-color: transparent;
+}
+
+.offering-text p {
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .offering-card,
+  .offering-card.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .offering-img img {
+    max-width: 300px;
+  }
+}
+
+

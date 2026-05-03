@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>JS Tutorials</h1>
+     <h2>Function</h2>
+
+     <script>
+          //Function Declaration
+          function display(val){
+               //lines of codes
+               console.log("Hello");
+               console.log("Hello" + val);
+          }
+
+          //Function Expression
+          let display1 = function(val){
+               //lines of codes
+               console.log("Hello");
+               console.log("Hello" + val);         
+          }
+
+          //Arrow Function ES6
+          let display2 = (val) =>{
+               //lines of codes
+               console.log("Hello");
+               console.log("Hello" + val);
+          }
+
+
+          display(5);
+          display1(6);
+          display2(7);
+     </script>
+</body>
+</html>

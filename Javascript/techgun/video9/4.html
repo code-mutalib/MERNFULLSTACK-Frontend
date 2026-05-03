@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>JS Tutorials</h1>
+     <h2>Return in Funtion</h2>
+
+     <script>
+          /*function add(a, b){
+               console.log(a+b);
+          }
+
+          let c = add(5,6);
+          // console.log(c);
+          add(5,6); */
+
+// ---------------------------------------------------------------------------------------------------------------------
+
+          /*
+          function add(a, b){
+               return a + b;
+          }
+
+          let c = add(5,6);
+          
+          document.write(c); */
+
+// ---------------------------------------------------------------------------------------------------------------------
+
+          /*function add(a, b){
+               let d = a + b;
+               return d; //return ke baad function execute nahi hota hai
+          }
+
+          let c = add(5,6);
+               
+          document.write(c); */
+
+// ---------------------------------------------------------------------------------------------------------------------
+
+          /*function add(a, b){
+               return 0;  //After a return a function stop it's execution
+               let d = [2, 3, 4];
+               return d;  //return cannot be used repeatedly in a singl function
+          }
+
+          let c = add(5,6);
+               
+          document.write(c); */
+
+// ---------------------------------------------------------------------------------------------------------------------
+
+          
+          function add(a, b){
+               if( a > b){
+                    return 1;
+               }
+               else if(b > a){
+                    return -1;
+               }else{
+                    return 0;
+               }
+          }
+
+          let c = add(5,6);
+               
+          document.write(c);          
+     </script>
+</body>
+</html>

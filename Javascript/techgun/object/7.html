@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>Methods in Object</h1>
+     <h2>Methods of creating method in object</h2>
+
+     <script>
+          let person = {
+               firstName : 'Abdul',
+               lastName : 'Mutalib',    
+               // third way o creating a method
+               sayHello : function () {    //make a function at the time of declaration
+               console.log("Hello !");        
+          }
+     };
+     person.sayHello();
+
+          //first way of creating a method
+          
+          /* person.sayHello = function () {     //ananomous function
+               console.log("Hello !");        
+          }
+
+          person.sayHello(); */
+
+/*-----------------------------------------------------------------------------------------*/
+
+          //second way of creating a method
+
+          /*function greet(){
+               console.log("Hello !");
+          }
+          person.sayHello = greet;
+          person.sayHello();*/
+
+     </script>
+</body>
+</html>

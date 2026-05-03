@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1></h1>
+
+     <script>
+          const fruits = ["Banana", "Orange", "Apple", "Mango"];
+    console.log(fruits);
+    fruits.splice(1, 1, "Lemon", "Kiwi",'Grapes');
+    //first parameter index from where the operation starts
+    //second parameter how many elements to be deleted
+     //third parameter elements to be added
+    console.log(fruits);
+    fruits.splice(3, 1) //it will delete 1 element from index 3
+    console.log(fruits);
+     </script>
+</body>
+</html>

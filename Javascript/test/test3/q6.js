@@ -1,0 +1,1 @@
+document.write("red, india, biryani");

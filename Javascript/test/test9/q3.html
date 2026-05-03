@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>Q3 Write a function which takes n number of arguments and return the average of n Numbers. use rest parameter</h1>
+
+     <script>
+          average = (...args)=>{
+               let sum = 0;
+               for(let i of args){
+                    sum += i;
+               }
+               return sum/args.length;
+          }
+
+          console.log(average(2,10,5,20,50));
+     </script>
+</body>
+</html>
+</html>

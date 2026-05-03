@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>setTimeout function example</h1>
+     <!-- assyncronous means parallel exucution -->
+     <script>
+          function greet() {
+               console.log('Today is a good day');
+          }
+          console.log('hello');
+          // setTimeout(greet,3000)  //callback
+          //time is in millisecond
+          setTimeout(()=>{
+               console.log('Today, I am happy')
+          },3000)
+          console.log('last day');
+     </script>
+</body>
+</html>

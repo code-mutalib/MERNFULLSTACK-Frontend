@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HTML Form</title>
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+      <h1>HTML Form</h1>
+      <hr />
+      <label for="username">User Name:</label>
+      <input
+        type="text"
+        id="username"
+        placeholder="Enter your name"
+        value="Abdul Mutalib"
+        required
+      />
+      <br /><br />
+      <label>Password:</label>
+      <input
+        type="password"
+        placeholder="Enter your password"
+        maxlength="8"
+        required
+      />
+
+      <br /><br />
+      <label>Email</label>
+      <input type="email" required />
+      <br /><br />
+      </fieldset>
+
+      <!-- Gender Selection Start -->
+
+      <label>Select Gender: </label>
+      <label for="Male">Male</label>
+      <input type="radio" id="Male" name="gender" />
+
+      <label for="female">female</label>
+      <input type="radio" id="female" name="gender" />
+      <br /><br />
+
+      <!-- Gender Selection End -->
+
+      <label for="">Languages :</label>
+      <label for="english">English</label>
+      <input type="checkbox" id="english" />
+
+      <label for="marathi">Marathi</label>
+      <input type="checkbox" id="marathi" />
+
+      <label for="hindi">Hindi</label>
+      <input type="checkbox" id="hindi" />
+
+      <br /><br />
+
+      <label for="">Date of Birth </label>
+      <input type="date" />
+      <input type="time" />
+      
+      <br /><br />
+
+      <label for="">Select Time</label>
+      <input type="time" />
+
+      <br /><br />
+
+      <label for="">Select Month</label>
+      <input type="month" />
+
+      <br /><br />
+
+      <label for="">Select Week</label>
+      <input type="week" />
+
+      <br /><br />
+
+      <label for="">Select Color</label>
+      <input type="color" />
+
+      <br /><br />
+
+      <label for="">Choose File</label>
+      <input type="file" multiple />
+
+      <br /><br />
+
+      <label for="">Enter Number</label>
+      <input type="number" min="1" max="5" />
+
+      <br /><br />
+
+      <label for="">Select Range</label>
+      <input type="range" min="1" max="5" />
+
+      <br /><br />
+
+      <label for="">Search</label>
+      <input type="search" />
+
+      <br /><br />
+
+      <label for="">Select Your City</label>
+      <select name="" id="">
+        <option value="">Select City...</option>
+        <option >Pune</option>
+        <option >Mumbai</option>
+        <option >Nanded</option>
+        <option >Aurangabad</option>
+      </select>
+
+      <br /><br />
+
+      <label for="">Message:</label>
+      <br />
+      <textarea cols="30" rows="6"></textarea>
+      
+      <br /><br />
+      <input type="reset">
+      <input type="submit" />
+    </form>
+  </body>
+</html>

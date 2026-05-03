@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>
+      16)Create a function checkEvenOdd(num) that checks if a number is even or
+      odd. Set up an onclick event for a button to call this function and
+      display an alert with the result for a hardcoded number.
+    </p>
+    <br /><br />
+    <button onclick="checkEvenOdd(4)">click me</button>
+
+    <script>
+      function checkEvenOdd(num) {
+        if (num % 2 == 0) {
+          alert(`The ${num} is an even number`);
+        } else {
+          alert(`The ${num} is an odd number`);
+        }
+      }
+     //  console.log(checkEvenOdd());
+    </script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Practice</title>
+</head>
+<body>
+     <h1>object literal</h1>
+
+     <script>
+          let mobile = {
+               company : "Samsung",
+               model : "Galaxy S21",
+               color : "Cyrstalline Blue",
+               price : 20000,
+               ram : "8g",
+               storage : "256gb",
+               calling:function () {
+                    console.log("Mobile is for Gaming");
+                    return "hello";
+               }
+          }
+
+         let a = mobile.company  //dot-notation
+         let b = mobile.price
+         let c = mobile["company"] //Array notation
+         console.log(a);
+         console.log(b);
+         console.log(c);
+         console.log(mobile["ram"]);
+     </script>
+</body>
+</html>

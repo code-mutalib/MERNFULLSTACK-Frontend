@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>Q3 What are the differences between ES6 class and ES5 function constructors explain with example?</h1>
+
+     <script>
+          class Emp {
+               constructor(name,empId,salary) {
+                    this.name=name
+                    this.empId=empId
+                    this.salary=salary
+               }
+          }
+          let emp1 = new Emp('Abdul Mutalib',1609,14000)
+          console.log(emp1);
+          let emp2 = new Emp('Furqan ',1612,10000)
+          console.log(emp2);
+          let emp3 = new Emp('sohail ',1605,14000)
+          console.log(emp3);
+
+
+
+
+          function person(name,classs,rollNo) {
+               this.name=name
+               this.classs=classs
+               this.rollNo=rollNo
+          }
+           let person1 = new person('Abdul Mutalib',1609,14000)
+          console.log(person1);
+          let person2 = new person('Furqan ',1612,10000)
+          console.log(person2);
+          let person3 = new person('sohail ',1605,14000)
+          console.log(person3);
+      </script>
+</body>
+</html>

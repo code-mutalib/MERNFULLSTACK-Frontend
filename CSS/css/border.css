@@ -1,0 +1,38 @@
+.myBorder p{
+     
+     border-style: solid;
+     /* border-style: dotted; */
+     /* border-style: double; */
+
+     /* border-width: thin  ; */
+     /* border-width: 10px 5px; (Top-Bottom, Left-Right) */
+
+     /* border-color: green; */
+
+     border: 10px solid green;
+     /* border-left: 20px solid blue; */
+     /* border-bottom: 20px solid blue; */
+     /* border-top: 20px solid red; */
+
+     border-radius: 20px;
+
+}
+
+.box{
+     border: 2px solid red;
+     background-color: palevioletred;
+     height: 200px;
+     /* width: 200px; */
+     width: 90%;
+
+     /* border-radius: 50%; */
+
+     border-radius: 5px 20% 40px 70px;
+     /* border-radius: 20px */
+}
+
+img{
+     height: 200px;
+     width: 200px;
+     border-radius: 50%;
+}

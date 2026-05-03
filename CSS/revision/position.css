@@ -1,0 +1,46 @@
+body{
+     margin: 0px;
+     padding: 0px;
+}
+.master-parent{
+     border: 1px solid green;
+     margin: 20px;
+}
+.parent{
+     border: 1px solid red;
+     margin: 20px;
+     padding: 20px;
+}
+.position1{
+     height: 100px;
+     width: 100px;
+     background-color: red;
+     position: relative;
+     left: 100px;
+     top: 50px;
+}
+
+.position2{
+     height: 100px;
+     width: 100px;
+     background-color: blue;
+     position: absolute;
+     left: 20px;
+     top: 50px;
+}
+
+.position3{
+     height: 100px;
+     width: 100px;
+     background-color: green;
+     position: fixed;
+     bottom: 20px;
+     right: 20px;
+}
+.position4{
+     height: 100px;
+     width: 100px;
+     background-color: black;
+     position: sticky;
+     top: 20px;
+}
